@@ -1,5 +1,5 @@
 # Official demo
-* [codimd.org](https://demo.codimd.org) 🇺🇸 Issuer: CloudFlare, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=demo.codimd.org)
+* [demo.codimd.org](https://demo.codimd.org) 🇺🇸 Issuer: CloudFlare, [SSLLabs Verification](https://www.ssllabs.com/ssltest/analyze.html?d=demo.codimd.org)
 
 # List of public instances
 Please add new instances to the bottom of the list
